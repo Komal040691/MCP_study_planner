@@ -1,0 +1,62 @@
+[
+  {
+    "subject": "Python",
+    "topic": "Variables",
+    "duration_minutes": 60,
+    "date": "2026-06-01"
+  },
+  {
+    "subject": "Python",
+    "topic": "Loops",
+    "duration_minutes": 90,
+    "date": "2026-06-02"
+  },
+  {
+    "subject": "Machine Learning",
+    "topic": "Linear Regression",
+    "duration_minutes": 120,
+    "date": "2026-06-03"
+  },
+  {
+    "subject": "Data Structures",
+    "topic": "Arrays",
+    "duration_minutes": 75,
+    "date": "2026-06-04"
+  },
+  {
+    "subject": "Python",
+    "topic": "Functions",
+    "duration_minutes": 90,
+    "date": "2026-06-11"
+  },
+  {
+    "subject": "AI",
+    "topic": "Neural Networks",
+    "duration_minutes": 90,
+    "date": "2026-06-11"
+  },
+  {
+    "subject": "AI",
+    "topic": "Neural Networks",
+    "duration_minutes": 90,
+    "date": "2026-06-11"
+  },
+  {
+    "subject": "Python",
+    "topic": "Functions",
+    "duration_minutes": 90,
+    "date": "2026-06-11"
+  },
+  {
+    "subject": "Python",
+    "topic": "Functions",
+    "duration_minutes": 90,
+    "date": "2026-06-11"
+  },
+  {
+    "subject": "Python",
+    "topic": "Functions",
+    "duration_minutes": 90,
+    "date": "2026-06-11"
+  }
+]

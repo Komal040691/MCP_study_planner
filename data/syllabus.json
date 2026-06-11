@@ -1,0 +1,24 @@
+{
+  "Python": [
+    "Variables",
+    "Loops",
+    "Functions",
+    "OOP",
+    "Modules"
+  ],
+  "Machine Learning": [
+    "Linear Regression",
+    "Logistic Regression",
+    "Decision Trees",
+    "Random Forest",
+    "Neural Networks"
+  ],
+  "Data Structures": [
+    "Arrays",
+    "Linked Lists",
+    "Stacks",
+    "Queues",
+    "Trees",
+    "Graphs"
+  ]
+}
